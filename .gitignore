@@ -1,3 +1,22 @@
 bin/*
 !.gitkeep
 
+# CLion / CMake local files
+.idea/
+cmake-build-*/
+CMakeUserPresets.json
+
+# Native build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.o
+*.obj
+*.pdb
+
+# Python helper cache
+__pycache__/
+*.py[cod]

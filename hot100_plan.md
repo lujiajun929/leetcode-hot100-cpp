@@ -1,50 +1,189 @@
-# Hot 100 Practice Order
+# LeetCode Hot 100 两周计划
 
-## Week 1: Array, Hash, Two Pointers
+开始日期：________　结束日期：________
 
-- [x] 0001 Two Sum
-- [x] 0049 Group Anagrams
-- [ ] 0128 Longest Consecutive Sequence
-- [ ] 0283 Move Zeroes
-- [ ] 0011 Container With Most Water
-- [ ] 0015 3Sum
-- [ ] 0042 Trapping Rain Water
-- [ ] 0560 Subarray Sum Equals K
-- [ ] 0238 Product of Array Except Self
-- [ ] 0053 Maximum Subarray
-- [ ] 0056 Merge Intervals
-- [ ] 0189 Rotate Array
+范围按官方「LeetCode 热题 100」整理：Easy/Medium 共 88 题放入 14 天；12 道 Hard 单独列出，不占两周进度。所有源文件均从空白函数骨架开始。
 
-## Week 2: Sliding Window, String, Matrix
+## 执行规则
 
-- [ ] 0003 Longest Substring Without Repeating Characters
-- [ ] 0438 Find All Anagrams in a String
-- [ ] 0076 Minimum Window Substring
-- [ ] 0239 Sliding Window Maximum
-- [ ] 0005 Longest Palindromic Substring
-- [ ] 0647 Palindromic Substrings
-- [ ] 0073 Set Matrix Zeroes
-- [ ] 0054 Spiral Matrix
-- [ ] 0048 Rotate Image
-- [ ] 0240 Search a 2D Matrix II
-- [ ] 0041 First Missing Positive
+- 每天 4–6 小时：20 分钟复刷，两个 2 小时新题块，最后 30–60 分钟提交与笔记。
+- Easy 独立思考上限 20 分钟，Medium 35 分钟；超时先看提示，再超时看题解，随后关掉题解重写。
+- 状态不要只记 AC：`绿 = 独立 AC`，`黄 = 看提示后 AC`，`红 = 看题解/仍不会`。
+- 每题至少测题目示例、最小边界、自造反例。当天必须提交并记录复杂度和错误原因。
+- D+1 只需口述全部题；D+3 重写黄/红题；D+7 随机复写当天最弱的 2 题。
+- 当天没做完的题不挤占次日复刷时间，先标红并放到 Day 14 缓冲区。
 
-## Week 3: Linked List
+## Week 1：基础结构与高频模式（45 题）
 
-- [x] 0206 Reverse Linked List
-- [ ] 0021 Merge Two Sorted Lists
-- [ ] 0141 Linked List Cycle
-- [ ] 0142 Linked List Cycle II
-- [ ] 0160 Intersection of Two Linked Lists
-- [ ] 0234 Palindrome Linked List
-- [ ] 0019 Remove Nth Node From End of List
-- [ ] 0024 Swap Nodes in Pairs
-- [ ] 0025 Reverse Nodes in k-Group
-- [ ] 0002 Add Two Numbers
-- [ ] 0138 Copy List with Random Pointer
-- [ ] 0148 Sort List
+### Day 1｜哈希、双指针、数组（6 题）
 
-## Later Weeks
+- [ ] 0001 两数之和（Easy）
+- [ ] 0049 字母异位词分组（Medium）
+- [ ] 0128 最长连续序列（Medium）
+- [ ] 0283 移动零（Easy）
+- [ ] 0011 盛最多水的容器（Medium）
+- [ ] 0015 三数之和（Medium）
 
-Continue with stack/queue/heap, binary tree, backtracking, graph, dynamic programming, greedy, binary search, and bit manipulation.
+### Day 2｜前缀、数组、矩阵（7 题）
 
+- [ ] 0560 和为 K 的子数组（Medium）
+- [ ] 0189 轮转数组（Medium）
+- [ ] 0238 除自身以外数组的乘积（Medium）
+- [ ] 0073 矩阵置零（Medium）
+- [ ] 0054 螺旋矩阵（Medium）
+- [ ] 0048 旋转图像（Medium）
+- [ ] 0053 最大子数组和（Medium）
+
+### Day 3｜滑动窗口、字符串、贪心（7 题）
+
+- [ ] 0240 搜索二维矩阵 II（Medium）
+- [ ] 0003 无重复字符的最长子串（Medium）
+- [ ] 0438 找到字符串中所有字母异位词（Medium）
+- [ ] 0005 最长回文子串（Medium）
+- [ ] 0121 买卖股票的最佳时机（Easy）
+- [ ] 0763 划分字母区间（Medium）
+- [ ] 0056 合并区间（Medium）
+
+### Day 4｜链表基础（7 题）
+
+- [ ] 0206 反转链表（Easy）
+- [ ] 0160 相交链表（Easy）
+- [ ] 0234 回文链表（Easy）
+- [ ] 0141 环形链表（Easy）
+- [ ] 0142 环形链表 II（Medium）
+- [ ] 0021 合并两个有序链表（Easy）
+- [ ] 0019 删除链表的倒数第 N 个结点（Medium）
+
+### Day 5｜链表进阶、树的入口（6 新）
+
+- [ ] 0002 两数相加（Medium）
+- [ ] 0024 两两交换链表中的节点（Medium）
+- [ ] 0138 随机链表的复制（Medium）
+- [ ] 0148 排序链表（Medium）
+- [ ] 0146 LRU 缓存（Medium）
+- [ ] 0094 二叉树的中序遍历（Easy）
+
+### Day 6｜二叉树递归与 BFS（6 新）
+
+- [ ] 0104 二叉树的最大深度（Easy）
+- [ ] 0226 翻转二叉树（Easy）
+- [ ] 0101 对称二叉树（Easy）
+- [ ] 0543 二叉树的直径（Easy）
+- [ ] 0102 二叉树的层序遍历（Medium）
+- [ ] 0108 将有序数组转换为二叉搜索树（Easy）
+
+### Day 7｜BST 与树上路径（6 新 + 周复盘）
+
+- [ ] 0098 验证二叉搜索树（Medium）
+- [ ] 0230 二叉搜索树中第 K 小的元素（Medium）
+- [ ] 0199 二叉树的右视图（Medium）
+- [ ] 0114 二叉树展开为链表（Medium）
+- [ ] 0105 从前序与中序遍历序列构造二叉树（Medium）
+- [ ] 0437 路径总和 III（Medium）
+- [ ] 更新 `notes/weekly_review.md`，从 Day 1–7 选 3 道黄/红题进入下周复刷
+
+## Week 2：图、回溯、查找、栈堆与 DP（43 题）
+
+### Day 8｜树、图、Trie（6 新）
+
+- [ ] 0236 二叉树的最近公共祖先（Medium）
+- [ ] 0200 岛屿数量（Medium）
+- [ ] 0994 腐烂的橘子（Medium）
+- [ ] 0207 课程表（Medium）
+- [ ] 0208 实现 Trie（前缀树）（Medium）
+- [ ] 0046 全排列（Medium）
+
+### Day 9｜回溯（6 新）
+
+- [ ] 0078 子集（Medium）
+- [ ] 0017 电话号码的字母组合（Medium）
+- [ ] 0039 组合总和（Medium）
+- [ ] 0022 括号生成（Medium）
+- [ ] 0079 单词搜索（Medium）
+- [ ] 0131 分割回文串（Medium）
+
+### Day 10｜二分与基础栈（7 新）
+
+- [ ] 0035 搜索插入位置（Easy）
+- [ ] 0074 搜索二维矩阵（Medium）
+- [ ] 0034 在排序数组中查找元素的第一个和最后一个位置（Medium）
+- [ ] 0033 搜索旋转排序数组（Medium）
+- [ ] 0153 寻找旋转排序数组中的最小值（Medium）
+- [ ] 0020 有效的括号（Easy）
+- [ ] 0155 最小栈（Medium）
+
+### Day 11｜栈、堆、贪心（7 新）
+
+- [ ] 0394 字符串解码（Medium）
+- [ ] 0739 每日温度（Medium）
+- [ ] 0215 数组中的第 K 个最大元素（Medium）
+- [ ] 0347 前 K 个高频元素（Medium）
+- [ ] 0055 跳跃游戏（Medium）
+- [ ] 0045 跳跃游戏 II（Medium）
+- [ ] 0070 爬楼梯（Easy）
+
+### Day 12｜一维动态规划（7 新）
+
+- [ ] 0118 杨辉三角（Easy）
+- [ ] 0198 打家劫舍（Medium）
+- [ ] 0279 完全平方数（Medium）
+- [ ] 0322 零钱兑换（Medium）
+- [ ] 0139 单词拆分（Medium）
+- [ ] 0300 最长递增子序列（Medium）
+- [ ] 0152 乘积最大子数组（Medium）
+
+### Day 13｜背包、二维 DP、位运算（7 新）
+
+- [ ] 0416 分割等和子集（Medium）
+- [ ] 0062 不同路径（Medium）
+- [ ] 0064 最小路径和（Medium）
+- [ ] 1143 最长公共子序列（Medium）
+- [ ] 0072 编辑距离（Medium）
+- [ ] 0136 只出现一次的数字（Easy）
+- [ ] 0169 多数元素（Easy）
+
+### Day 14｜技巧题 + 总复盘缓冲（3 新）
+
+- [ ] 0075 颜色分类（Medium）
+- [ ] 0031 下一个排列（Medium）
+- [ ] 0287 寻找重复数（Medium）
+- [ ] 补齐前 13 天未完成题
+- [ ] 重新独立写出所有红题；黄题至少口述状态定义/不变量
+- [ ] 运行 `./run.sh all` 做本地全量回归
+- [ ] 更新 `notes/weekly_review.md`，列出下一轮最需要复刷的 10 题
+
+## Hard 延伸阶段（12 题，不计入两周）
+
+建议按已学模式分 4 天、每天 3 题；第一遍可把独立思考上限放宽到 45–60 分钟。
+
+### Hard Day 1｜数组与窗口
+
+- [ ] 0041 缺失的第一个正数
+- [ ] 0042 接雨水
+- [ ] 0076 最小覆盖子串
+
+### Hard Day 2｜队列与链表
+
+- [ ] 0239 滑动窗口最大值
+- [ ] 0025 K 个一组翻转链表
+- [ ] 0023 合并 K 个升序链表
+
+### Hard Day 3｜树、回溯与二分
+
+- [ ] 0124 二叉树中的最大路径和
+- [ ] 0051 N 皇后
+- [ ] 0004 寻找两个正序数组的中位数
+
+### Hard Day 4｜单调栈、堆与 DP
+
+- [ ] 0084 柱状图中最大的矩形
+- [ ] 0295 数据流的中位数
+- [ ] 0032 最长有效括号
+
+## 两周完成标准
+
+- [ ] 88 道非 Hard 全部至少提交 AC 一次
+- [ ] 每道题都有本地可运行测试，不只有网站提交记录
+- [ ] 每道题能说出核心模式和时间/空间复杂度
+- [ ] 黄/红题都有下一次复刷日期
+- [ ] 能从空白独立写出每个大类至少 2 道代表题
